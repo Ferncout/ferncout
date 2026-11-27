@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=header"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=header"/>
 </div>
 
 <h1 align="center">Fernanda Coutinho Corrêa Calazans</h1>
@@ -98,7 +98,7 @@ As minhas contribuições são realizadas sob o usuário [**UF-Drive**](https://
 </p>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=footer"/>
 </div>
 
 
