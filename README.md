@@ -93,6 +93,7 @@ Integro a equipe de **telemetria** do Projeto Solares, iniciativa da UFES dedica
  
 - 🐙 GitHub: [@Ferncout](https://github.com/Ferncout)
 - 📷 Instagram: [@ferncout07](https://www.instagram.com/ferncout07)
+- 💼 Linkedin: [Fernanda Coutinho](https://www.linkedin.com/in/fernanda-coutinho-a1a97a243/)
 
 
 
